@@ -1,0 +1,134 @@
+{
+  "affordableHousing": [
+    {
+      "id": "ah-001",
+      "title": "Harbor View Apartments",
+      "location": "San Francisco, CA",
+      "status": "completed",
+      "units": 120,
+      "year": "2023",
+      "description": "A mixed-income residential development featuring energy-efficient design and community spaces.",
+      "image": "/images/affordable-housing.jpg",
+      "features": [
+        "LEED Silver Certified",
+        "Community Center",
+        "Playground & Green Spaces",
+        "Energy-Efficient Design"
+      ],
+      "funding": [
+        "LIHTC",
+        "City Housing Trust Fund"
+      ]
+    },
+    {
+      "id": "ah-002",
+      "title": "Riverside Family Housing",
+      "location": "Oakland, CA",
+      "status": "in-progress",
+      "units": 85,
+      "year": "2024",
+      "description": "Affordable family housing with on-site services and proximity to public transit.",
+      "image": "/images/portfolio-1.jpg",
+      "features": [
+        "On-Site Childcare",
+        "Transit-Oriented",
+        "Accessible Units",
+        "Job Training Programs"
+      ],
+      "funding": [
+        "LIHTC",
+        "HOME Investment Partnerships"
+      ]
+    },
+    {
+      "id": "ah-003",
+      "title": "Pine Grove Senior Living",
+      "location": "San Jose, CA",
+      "status": "completed",
+      "units": 60,
+      "year": "2022",
+      "description": "Senior housing designed with accessibility and community engagement in mind.",
+      "image": "/images/portfolio-2.jpg",
+      "features": [
+        "Age-Restricted Community",
+        "On-Site Healthcare Services",
+        "Accessible Design",
+        "Social Programs"
+      ],
+      "funding": [
+        "LIHTC",
+        "State Housing Funds"
+      ]
+    }
+  ],
+  "hotelDevelopment": [
+    {
+      "id": "hd-001",
+      "title": "Grand Hyatt Downtown",
+      "location": "Los Angeles, CA",
+      "status": "completed",
+      "rooms": 350,
+      "year": "2023",
+      "description": "Luxury urban hotel with premium amenities and business facilities.",
+      "image": "/images/hotel-dev.jpg",
+      "features": [
+        "350 Luxury Rooms",
+        "Ballroom & Conference Space",
+        "Rooftop Restaurant",
+        "Fitness Center & Spa"
+      ],
+      "investment": "$120M"
+    },
+    {
+      "id": "hd-002",
+      "title": "Courtyard Innovation Center",
+      "location": "San Francisco, CA",
+      "status": "in-progress",
+      "rooms": 180,
+      "year": "2024",
+      "description": "Mid-market hotel catering to business travelers near tech hub.",
+      "image": "/images/portfolio-1.jpg",
+      "features": [
+        "180 Business Rooms",
+        "Co-Working Space",
+        "Meeting Facilities",
+        "Modern Design"
+      ],
+      "investment": "$75M"
+    }
+  ],
+  "propertyManagement": [
+    {
+      "id": "pm-001",
+      "title": "Metro Office Complex",
+      "location": "San Francisco, CA",
+      "status": "active",
+      "sqft": "250,000",
+      "type": "Commercial",
+      "description": "Class A office building with comprehensive property management services.",
+      "image": "/images/property-mgmt.jpg",
+      "services": [
+        "24/7 Security",
+        "Maintenance & Repairs",
+        "Tenant Relations",
+        "Financial Reporting"
+      ]
+    },
+    {
+      "id": "pm-002",
+      "title": "Golden Gate Retail Center",
+      "location": "Oakland, CA",
+      "status": "active",
+      "sqft": "85,000",
+      "type": "Retail",
+      "description": "Multi-tenant retail center with high occupancy rates and strong tenant retention.",
+      "image": "/images/portfolio-2.jpg",
+      "services": [
+        "Lease Management",
+        "Tenant Improvements",
+        "Common Area Maintenance",
+        "Marketing Support"
+      ]
+    }
+  ]
+}

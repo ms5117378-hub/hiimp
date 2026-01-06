@@ -1,0 +1,58 @@
+{
+  "affordableHousing": [
+    {
+      "id": "t-001",
+      "name": "Maria Santos",
+      "role": "Executive Director, Bay Area Housing Trust",
+      "company": "Bay Area Housing Trust",
+      "testimonial": "HIG Companies consistently delivers high-quality affordable housing projects that meet our community's needs. Their attention to detail and commitment to compliance is unmatched.",
+      "rating": 5,
+      "verified": true,
+      "project": "Harbor View Apartments"
+    },
+    {
+      "id": "t-002",
+      "name": "Robert Chen",
+      "role": "Director of Planning, City of Oakland",
+      "company": "City of Oakland",
+      "testimonial": "Working with HIG Companies on our affordable housing initiatives has been transformative. Their expertise in navigating complex funding structures ensures projects move forward efficiently.",
+      "rating": 5,
+      "verified": true,
+      "project": "Riverside Family Housing"
+    }
+  ],
+  "propertyManagement": [
+    {
+      "id": "t-003",
+      "name": "Jennifer Walsh",
+      "role": "CFO, TechVentures Inc.",
+      "company": "TechVentures Inc.",
+      "testimonial": "HIG Companies' property management team has been exceptional. They understand the unique needs of our business and maintain our facilities to the highest standards.",
+      "rating": 5,
+      "verified": true,
+      "project": "Metro Office Complex"
+    },
+    {
+      "id": "t-004",
+      "name": "David Kim",
+      "role": "Property Owner",
+      "company": "DK Investments",
+      "testimonial": "Their compliance expertise in LIHTC and government programs gives us peace of mind. We trust HIG Companies with our most valuable assets.",
+      "rating": 5,
+      "verified": true,
+      "project": "Golden Gate Retail Center"
+    }
+  ],
+  "hotelDevelopment": [
+    {
+      "id": "t-005",
+      "name": "Michael Thompson",
+      "role": "VP of Development, Hospitality Partners",
+      "company": "Hospitality Partners",
+      "testimonial": "HIG Companies has a proven track record in hotel development. Their ROI-focused approach and deep understanding of the hospitality market consistently delivers exceptional results.",
+      "rating": 5,
+      "verified": true,
+      "project": "Grand Hyatt Downtown"
+    }
+  ]
+}
